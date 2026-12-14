@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /whatsapp-
+
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://www.kawanasantiago.com/sitemap.xml
